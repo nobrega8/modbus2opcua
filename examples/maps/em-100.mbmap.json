@@ -1,0 +1,16 @@
+{
+  "mbmap": 2,
+  "vendor": "Example Corp",
+  "model": "EM-100",
+  "description": "Single-phase energy meter",
+  "protocol": "tcp",
+  "unit_id": 1,
+  "byte_order": "big",
+  "word_order": "big",
+  "registers": [
+    {"name": "Voltage", "group": "Measurements", "area": "input", "address": 0, "type": "float32", "unit": "V", "description": "RMS voltage"},
+    {"name": "Current", "group": "Measurements", "area": "input", "address": 2, "type": "float32", "unit": "A", "description": "RMS current"},
+    {"name": "Active energy", "group": "Energy", "area": "holding", "address": 256, "type": "uint32", "scale": 0.01, "unit": "kWh", "word_order": "little"},
+    {"name": "Serial number", "group": "Info", "area": "holding", "address": 1024, "type": "string", "length": 8}
+  ]
+}

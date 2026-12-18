@@ -1,0 +1,11 @@
+[server]
+endpoint = "opc.tcp://0.0.0.0:4840"
+read_only = true
+
+[[devices]]
+name = "EM100_01"
+map = "./maps/em-100.mbmap.json"
+transport = "tcp"
+address = "127.0.0.1:5020"
+unit_id = 1
+poll_interval_ms = 1000
