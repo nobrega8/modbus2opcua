@@ -21,11 +21,15 @@ pub struct ServerConfig {
     /// Safe default: writes are refused unless this is explicitly `false`.
     #[serde(default = "yes")]
     pub read_only: bool,
+    /// Phase 1 only offers the unsecured (SecurityPolicy None) endpoint. It must be
+    /// enabled explicitly; the server refuses to start otherwise. Development use only.
+    #[serde(default)]
+    pub allow_insecure_none: bool,
 }
 
 impl Default for ServerConfig {
     fn default() -> Self {
-        Self { endpoint: default_endpoint(), read_only: true }
+        Self { endpoint: default_endpoint(), read_only: true, allow_insecure_none: false }
     }
 }
 

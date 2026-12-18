@@ -1,6 +1,7 @@
 [server]
 endpoint = "opc.tcp://0.0.0.0:4840"
 read_only = true
+allow_insecure_none = true   # development only: no OPC UA security yet
 
 [[devices]]
 name = "EM100_01"
