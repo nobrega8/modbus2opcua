@@ -1,6 +1,7 @@
 mod config;
 mod mbmap;
 mod poll;
+mod store;
 
 use clap::{Parser, Subcommand};
 use std::path::{Path, PathBuf};
