@@ -3,7 +3,6 @@ name = "modbus-opcua"
 version = "0.1.0"
 edition = "2021"
 description = "Standalone Modbus to OPC UA gateway driven by MBMap register maps"
-license = "MPL-2.0"
 
 [dependencies]
 anyhow = "1.0.105"

@@ -1,1 +1,7 @@
 /target
+# runtime-generated certificates and private keys
+/pki/
+/own/
+/private/
+*.pem
+*.der
